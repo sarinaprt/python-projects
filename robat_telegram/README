@@ -1,0 +1,70 @@
+# Telegram Bot Project
+
+This project is a Telegram bot designed for managing and selling books and theater shows. Users can easily browse, search, and order products using interactive buttons and commands.  
+
+## Features
+
+- Supports two main categories:
+  - 📚 E-Books
+  - Theaters
+- View products, daily/monthly reports, and contact the admin
+- Add documents and photos (admin only)
+- Search by title or author
+- Interactive buttons for selecting quantity, purchasing, and navigating products
+
+## Commands
+
+- `/start` : Show information buttons and main menu
+- `/help` : Display all available commands
+- `/document` : Instructions for adding a file (admin only)
+- `/add_photo` : Instructions for adding a photo (admin only)
+
+## Buttons
+
+- 🛍️ Products : Display product categories
+- 📊 Daily / Monthly Report : User report (admin only)
+- ☎️ Contact Us : Contact information
+- Coming soon! : Features under development
+
+## How to Run
+
+1. Install required packages:
+```bash
+pip install pyTelegramBotAPI
+
+
+
+
+# Telegram Bot Project
+
+این پروژه یک ربات تلگرام است که برای فروش و مدیریت کتاب‌ها و تئاترها طراحی شده است. کاربران می‌توانند با استفاده از دکمه‌ها و دستورات، به راحتی محصول مورد نظر خود را مشاهده و سفارش دهند.  
+
+## ویژگی‌ها
+
+- پشتیبانی از دو دسته‌بندی اصلی:
+  - 📚 E-Books (کتاب‌های الکترونیکی)
+  - Theaters (تئاترها)
+- امکان مشاهده محصولات، گزارش روزانه/ماهانه، و ارتباط با ادمین
+- افزودن فایل و عکس توسط ادمین
+- قابلیت جستجو بر اساس عنوان یا نویسنده
+- دکمه‌های تعاملی برای انتخاب تعداد، خرید و مرور محصولات
+
+## دستورات
+
+- `/start` : نمایش دکمه‌های اطلاعات و منو
+- `/help` : نمایش تمام دستورات موجود
+- `/document` : دستورالعمل افزودن فایل (فقط برای ادمین)
+- `/add_photo` : دستورالعمل افزودن عکس (فقط برای ادمین)
+
+## دکمه‌ها
+
+- 🛍️ Products : نمایش دسته‌بندی محصولات
+- 📊 Daily / Monthly Report : گزارش کاربران (برای ادمین)
+- ☎️ Contact Us : اطلاعات تماس
+- Coming soon! : بخش‌های در حال توسعه
+
+## نحوه اجرا
+
+1. نصب کتابخانه‌های مورد نیاز:
+```bash
+pip install pyTelegramBotAPI
